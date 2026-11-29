@@ -1,4 +1,6 @@
-h1 {color: black;}
+h1 {color: black;
+transition: all 0.5s ease-in-out;}
+
 .azul {color: blue;
       background-color: lightblue;
       text-decoration: underline;}
@@ -19,6 +21,8 @@ h1:hover { color: red;
       height: 80px;}
 
 .logo {border-radius: 40%;}
+.logo:hover {
+    box-shadow: 0px 0px 15px 15px #ec731e;}
 
 nav {background-color: lightgreen;
       display: flex;
@@ -36,3 +40,126 @@ button {color: red;
 footer {display: flex;
       justify-content: space-around;
       align-items: center;}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #151923;
+    color: #ffffff;
+    padding: 30px;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    min-height: 500px;
+}
+
+/* Sección izquierda */
+.seccion-principal {
+    flex: 3;
+    background: #222938;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Ingredientes y preparación */
+.ingredientes,
+.preparacion {
+    background: #303b50;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    border-left: 5px solid #ec731e;
+    transition: 0.3s;
+}
+
+.ingredientes:hover,
+.preparacion:hover {
+    background: #3c4a63;
+    transform: translateX(5px);
+}
+
+/* Contenedor de fotos */
+.contenedor-fotos {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/* Fotos */
+.foto {
+    flex: 1;
+    height: 220px;
+    background: linear-gradient(135deg, #ec731e, #a84413);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.foto:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #ec731e;
+}
+
+/* Barra lateral */
+.barra-lateral {
+    flex: 1;
+    background: #222938;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Videos */
+.videos {
+    background: #303b50;
+    padding: 25px 15px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    border: 1px solid #ec731e;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.videos:hover {
+    background: #ec731e;
+    color: #151923;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(236,115,30,0.4);
+}
+
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column;
+    }
+
+    .contenedor-fotos {
+        flex-direction: column;
+    }
+
+    .foto {
+        height: 180px;
+    }
+}
